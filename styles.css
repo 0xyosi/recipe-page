@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --White: hsl(0, 0%, 100%);
+  --Stone-100: hsl(30, 54%, 90%);
+  --Stone-150: hsl(30, 18%, 87%);
+  --Stone-600: hsl(30, 10%, 34%);
+  --Stone-900: hsl(24, 5%, 18%);
+  --Brown-800: hsl(14, 45%, 36%);
+  --Rose-800: hsl(332, 51%, 32%);
+  --Rose-50: hsl(330, 100%, 98%);
+}
+
+body {
+  background-color: var(--Stone-900);
+  color: var(--Stone-600);
+  line-height: 1.6rem;
+}
+.container {
+  width: 100%;
+  max-width: 375px;
+  margin: 0 auto;
+
+  background-color: var(--White);
+}
+.omelette {
+  width: 100%;
+}
+.main {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.second-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+.title {
+  font-weight: 600;
+  font-family: "Young Serif", serif;
+}
+.description {
+  margin: 1rem 0;
+  font-family: Outfit;
+}
+.preparation-box {
+  padding: 1rem;
+  background-color: var(--Rose-50);
+  border-radius: 0.6rem;
+}
+.preparation-box h3 {
+  color: var(--Rose-800);
+  margin-bottom: 0.6rem;
+}
+
+.preparation-box ul {
+  padding: 1.2rem;
+  list-style-position: inside;
+}
+
+.preparation-box li {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+.second-section h2 {
+  color: var(--Brown-800);
+  font-weight: 600;
+  font-family: "Young Serif", serif;
+}
+.ingredients {
+  list-style-position: inside;
+  border-bottom: 0.1rem solid var(--Stone-150);
+  padding-bottom: 0.4rem;
+}
+.ingredients ul {
+  padding: 0.8rem;
+}
+
+.ingredients li {
+  margin-bottom: 0.5rem;
+  padding-left: 1rem;
+  text-indent: -1.3em;
+}
+.ingredients li::marker {
+  color: var(--Rose-800);
+}
+.instructions {
+  font-family: Outfit;
+  border-bottom: 0.1rem solid var(--Stone-150);
+}
+
+.instructions ol {
+  padding: 0.6rem;
+  list-style: none;
+  counter-reset: step-counter;
+  margin-top: 1.3rem;
+}
+.instructions ol li {
+  margin-bottom: 0.5rem;
+
+  position: relative;
+  padding-left: 1.5rem;
+  counter-increment: step-counter;
+}
+.instructions ol li::before {
+  content: counter(step-counter) ".";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: bold;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+
+  margin-top: 1.5rem;
+}
+
+table tr {
+  border-bottom: 0.1rem solid var(--Stone-150);
+  gap: 2rem;
+}
+table td {
+  padding: 0.5rem;
+  color: var(--Brown-800);
+  font-weight: 800;
+}
